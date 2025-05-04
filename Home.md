@@ -23,7 +23,7 @@
 
 * Cualquier cambio en las asignaciones o cronograma deberá ser acordado por todo el equipo.
 ### Indice
-* [Sprint 1]()
+* [Sprint 1](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1)
 * [Sprint 2]()
 * [Sprint 3]()
 
