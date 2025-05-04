@@ -23,8 +23,8 @@
 
 * Cualquier cambio en las asignaciones o cronograma deberá ser acordado por todo el equipo.
 ### Indice
-* Sprint 1
-* Sprint 2
-* Sprint 3
+* [Sprint 1]()
+* [Sprint 2]()
+* [Sprint 3]()
 
  
