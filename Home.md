@@ -25,6 +25,6 @@
 ### Indice
 * [Sprint 1](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1)
 * [Sprint 2](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-2)
-* [Sprint 3]()
+* [Sprint 3](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-3)
 
  
