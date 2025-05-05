@@ -2,11 +2,11 @@
 Jose Alejandro Rojas- 202313911
 ### Índice
 * [Backlog de arquitectura](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1-‐-Backlog-de-arquitectura)
-* [Motivadores]()
-* [Restricciones]()
-* [Vistas de arquitecturas generales]()
-* [DoR]()
-* [DoD]()
+* [Motivadores](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1-Motivadores)
+* [Restricciones](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1-Restricciones)
+* [Vistas de arquitecturas generales](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1--Vistas-de-arquitectura)
+* [DoR](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1--Definition-Of-Ready)
+* [DoD](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1-‐-Definition-Of-Done)
 * [Acta de retrospectiva]()
 
 
