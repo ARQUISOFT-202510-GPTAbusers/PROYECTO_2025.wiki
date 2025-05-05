@@ -7,7 +7,7 @@ Jose Alejandro Rojas Zapata
 * [Vistas de arquitecturas generales](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1--Vistas-de-arquitectura)
 * [DoR](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1--Definition-Of-Ready)
 * [DoD](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1--Definition-Of-Done)
-* [Acta de retrospectiva]()
+* [Acta de retrospectiva](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1-Acta-de-Retrospectiva)
 
 
 
