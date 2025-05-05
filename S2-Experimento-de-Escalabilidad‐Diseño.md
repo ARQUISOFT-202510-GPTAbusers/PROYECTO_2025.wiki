@@ -15,10 +15,10 @@
 
 
 - **Diagrama de componentes**
-![image.png](/.attachments/image-8fedbb7b-c55b-4ba9-974f-02f99451c11f.png)
+!imagen
 
 - **Diagrama de despliegue**
-![image.png](/.attachments/image-043015e3-e188-480c-b5a2-e51765b178f6.png)
+!imagen
 
 # **Estilos de arquitectura**
 - **MTV (Model-Template-View)**: Django tiene este estilo incorporado, asi que al usarlo, lo acoplamos mejor a su arquitectura. Ademas, que se organiza el codigo de manera clara, organizada y permite que sea reutilizable. 
