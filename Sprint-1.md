@@ -1,5 +1,5 @@
 ### Líder
-Jose Alejandro Rojas- 202313911
+Jose Alejandro Rojas Zapata
 ### Índice
 * [Backlog de arquitectura](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1-‐-Backlog-de-arquitectura)
 * [Motivadores](https://github.com/ARQUISOFT-202510-GPTAbusers/PROYECTO_2025/wiki/Sprint-1-Motivadores)
